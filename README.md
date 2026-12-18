@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi, I'm Michael. I build n8n automations and security workflows.
 
-<!--
-**cloudshift360-eg/cloudshift360-eg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in IT and security, and I automate the repetitive parts: alert routing, DMARC and M365 reporting, onboarding and offboarding.
 
-Here are some ideas to get you started:
+What I build
+- n8n workflows: a webhook comes in, the alert is filtered and enriched, then something acts on it
+- Microsoft 365 tenant security reviews
+- Google SecOps and Chronicle SIEM/SOAR setup
+- Social media content and posting plans for B2B and SaaS brands
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Published work
+- Security alert triage workflow for n8n, free to import and use: https://github.com/cloudshift360-eg/n8n-security-alert-triage
+- DMARC weekly summary workflow for n8n, free to import and use: https://github.com/cloudshift360-eg/dmarc-weekly-summary
+- Form to CRM and Slack workflow for n8n, free to import and use: https://github.com/cloudshift360-eg/form-to-crm-and-slack
+
+Hire me on Fiverr: https://www.fiverr.com/cloudshift360
+Find me on Upwork: https://www.upwork.com/freelancers/michaelzaka
+- n8n automation workflows for your IT and security team
+- Google SecOps, Chronicle SIEM and SOAR setup
+- SPF, DKIM and DMARC setup
+- Social media management and content
