@@ -1,21 +1,21 @@
-Hi, I'm Michael. I build n8n automations and security workflows.
+Hi, I'm Michael.
 
-I work in IT and security, and I automate the repetitive parts: alert routing, DMARC and M365 reporting, onboarding and offboarding.
+I work in IT infrastructure, cloud and security, mostly for financial services companies, and I automate the repetitive parts of it: running and hardening Microsoft 365 and Azure environments, setting up email authentication so a domain cannot be spoofed, wiring SIEM and SOAR so alerts get triaged instead of piling up, and writing n8n workflows that do the boring steps without anyone clicking through them.
 
-What I build
-- n8n workflows: a webhook comes in, the alert is filtered and enriched, then something acts on it
-- Microsoft 365 tenant security reviews
-- Google SecOps and Chronicle SIEM/SOAR setup
-- Social media content and posting plans for B2B and SaaS brands
+## What is in here
 
-Published work
-- Security alert triage workflow for n8n, free to import and use: https://github.com/cloudshift360-eg/n8n-security-alert-triage
-- DMARC weekly summary workflow for n8n, free to import and use: https://github.com/cloudshift360-eg/dmarc-weekly-summary
-- Form to CRM and Slack workflow for n8n, free to import and use: https://github.com/cloudshift360-eg/form-to-crm-and-slack
+Each repo does one thing and is meant to be used, not just read:
 
-Hire me on Fiverr: https://www.fiverr.com/cloudshift360  
-Find me on Upwork: https://www.upwork.com/freelancers/michaelzaka
-- n8n automation workflows for your IT and security team
-- Google SecOps, Chronicle SIEM and SOAR setup
-- SPF, DKIM and DMARC setup
-- Social media management and content
+- [n8n-security-alert-triage](https://github.com/cloudshift360-eg/n8n-security-alert-triage) - a webhook comes in, duplicates are dropped, severity is set, a Teams alert goes out only when it matters, and every alert is logged to a Google Sheet.
+- [dmarc-weekly-summary](https://github.com/cloudshift360-eg/dmarc-weekly-summary) - pulls DMARC aggregate reports and posts a weekly summary, so you can see who is sending as your domain.
+- [form-to-crm-and-slack](https://github.com/cloudshift360-eg/form-to-crm-and-slack) - a form submission lands in the CRM and in a Slack channel at the same time, with no manual copying.
+- [dmarc-spf-lint](https://github.com/cloudshift360-eg/dmarc-spf-lint) - an offline linter for DMARC and SPF records. Paste a record, get the syntax and policy problems with the reason for each. Standard library only, with unit tests.
+
+Each README says what you have to fill in before it runs in your own environment, and what the workflow or script does not do. None of these have been run against a live client environment yet, and the READMEs say so where that matters.
+
+## Working together
+
+I take on DMARC and email authentication work, Microsoft 365 and Google SecOps / Chronicle SIEM setups, and n8n automation builds.
+
+- Fiverr: https://www.fiverr.com/cloudshift360
+- Upwork: https://www.upwork.com/freelancers/michaelzaka
