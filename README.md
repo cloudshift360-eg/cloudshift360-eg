@@ -14,6 +14,7 @@ Each repo does one thing and is meant to be used, not just read:
 - [email-header-check](https://github.com/cloudshift360-eg/email-header-check) - reads a raw email header: the Received chain with hop delays, the SPF, DKIM and DMARC results, and the mismatches worth a second look.
 - [failed-logon-triage](https://github.com/cloudshift360-eg/failed-logon-triage) - triages a failed-logon export for password spray, repeated failures per account, and a successful logon after a run of failures.
 - [kql-lint](https://github.com/cloudshift360-eg/kql-lint) - lints KQL hunt queries for missing time filters, joins without a kind, and the other patterns that cost money or drop rows silently.
+- [sentinel-identity-detections](https://github.com/cloudshift360-eg/sentinel-identity-detections) - six KQL queries for identity attacks: password spray, spray that worked, MFA fatigue, mailbox forwarding rules, OAuth consent grants and legacy auth.
 
 Each README says what you have to fill in before it runs in your own environment, and what the workflow or script does not do. None of these have been run against a live client environment yet, and the READMEs say so where that matters.
 
